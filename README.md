@@ -38,4 +38,4 @@ Replace this picture with your own. Take a screenshot of the app on your phone, 
 
 ## AI note
 
-Replace this line with one sentence that says what you asked AI, or write "I didn't use AI".
+i use the claude and connect it to my vs code everything downloade by it and also i reset my laptop so that i can start from fresh for my class or ai na mjhy bataya k yahan apna name change kr do or bataya k return ki jagan condition lagaoo if ki.
